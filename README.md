@@ -90,3 +90,12 @@ Navigate to `http://localhost:8000` and allow camera permissions.
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](https://www.google.com/search?q=LICENSE) file for details.
+
+---
+
+## ☕ Support Developer
+
+If you find this project helpful, consider supporting the developer:
+
+- **Saweria:** https://saweria.co/fiqtor
+- **Buy Me a Coffee:** https://buymeacoffee.com/fiqtor
