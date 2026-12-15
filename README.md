@@ -1,10 +1,10 @@
-# 🖐️ 3D Hand Tracking - Cultivation Cube & 2D Screen Mask
+# 3D Hand Tracking - Cultivation Cube & 2D Screen Mask
 
 A real-time interactive WebGL application combining **MediaPipe Hands** and **Three.js**. This project tracks hand gestures using a webcam to project dynamic 3D objects, visual aura effects, and custom fragment shader screen masks in real-time.
 
 ---
 
-## ✨ Features
+## Features
 
 - **Dual Interaction Modes**:
   - **3D Cultivation Cube Mode**: Triggers when $\ge 4$ fingers are detected on either hand. Spawns a rotating, glowing 3D cube positioned dynamically between both hands with connecting energy aura lines.
@@ -20,7 +20,7 @@ A real-time interactive WebGL application combining **MediaPipe Hands** and **Th
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **HTML5 & CSS3**: Custom modern dark theme UI using Inter typography.
 - **JavaScript (ES6+)**
@@ -30,7 +30,7 @@ A real-time interactive WebGL application combining **MediaPipe Hands** and **Th
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 Since all dependencies are loaded via CDN, no complex build steps or node module installations are required.
 
@@ -68,7 +68,7 @@ Navigate to `http://localhost:8000` and allow camera permissions.
 
 ---
 
-## 🎛️ How It Works
+## How It Works
 
 1. **Camera Initialization**: The application requests media permissions and queries available video input devices.
 2. **Gesture Recognition**: MediaPipe processes each video frame, extracting 21 3D hand landmarks per hand.
@@ -78,7 +78,7 @@ Navigate to `http://localhost:8000` and allow camera permissions.
 
 ---
 
-## 👤 Author
+## Author
 
 **FIQTOR**
 
@@ -87,13 +87,13 @@ Navigate to `http://localhost:8000` and allow camera permissions.
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](https://www.google.com/search?q=LICENSE) file for details.
 
 ---
 
-## ☕ Support Developer
+## Support Developer
 
 If you find this project helpful, consider supporting the developer:
 
